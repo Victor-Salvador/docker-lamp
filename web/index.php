@@ -70,6 +70,8 @@ if ($pdo) {
     $error = $e->getMessage();
   }
 }
+
+//Comentario de prueba para git
 ?>
 <!doctype html>
 <html lang="es">
@@ -169,3 +171,4 @@ if ($pdo) {
   </div>
 </body>
 </html>
+
