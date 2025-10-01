@@ -1,0 +1,28 @@
+:root{                                   /* 1. Variables CSS globales (tokens de diseño). */
+  --bg:#f7f9fc;                          /* 2. Color de fondo general. */
+  --panel:#ffffff;                       /* 3. Color de paneles (tarjetas, header). */
+  --ink:#0f172a;                         /* 4. Color principal del texto. */
+  --muted:#64748b;                       /* 5. Texto secundario. */
+  --brand:#155eef;                       /* 6. Color de marca (botones/enlaces). */
+  --ok:#16a34a;                          /* 7. Verde para estados OK. */
+  --err:#dc2626;                         /* 8. Rojo para errores. */
+  --rad:14px;                            /* 9. Radio de borde estándar. */
+  --gap:20px;                            /* 10. Espaciado estándar. */
+}
+
+#contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.tablon{
+    flex: 1 1 300px;
+    background-color: var(--muted);
+    color: var(--ink);
+    border-radius: 8px;
+}
+
+@media (max-width: 860px) {
+    #to-do{order: 1;}
+}
